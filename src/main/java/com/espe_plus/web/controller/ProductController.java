@@ -1,6 +1,5 @@
 package com.espe_plus.web.controller;
 
-import com.espe_plus.domain.service.EcoAIService;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
